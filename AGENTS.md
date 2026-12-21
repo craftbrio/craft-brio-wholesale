@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Craft Brio catalogue
+
+- `src/data/products.ts` is generated from the supplied Excel catalogue and CDN asset pointers; regenerate it from the source spreadsheet rather than hand-editing individual product entries.
+- Public product data stays in `src/data`; enquiries and admin roles live in Lovable Cloud so private submissions are never bundled into the site.

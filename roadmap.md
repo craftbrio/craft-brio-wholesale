@@ -1,0 +1,10 @@
+# Craft Brio build
+
+- [x] Import the deduplicated Excel catalogue and embedded product thumbnails.
+- [x] Build the branded public site: Home, Products, Product detail, About, Bulk & Export, Contact.
+- [x] Add quote and contact enquiries with WhatsApp actions, secure storage, and owner email notifications.
+- [x] Add role-protected admin sign-in and a simple enquiries inbox; no staff profiles or permission levels.
+- [x] Keep the public lead flow WhatsApp-first and uncomplicated.
+- [x] Verify catalogue, forms, responsive pages, admin protection, and production build; commit the completed work.
+- [ ] Create the first admin account and assign its admin role (needs the owner's account details).
+- [ ] Replace the embedded thumbnails with full-resolution product photos when supplied.
