@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { SiteMotion } from "./site-motion";
 
 export function PageIntro({ eyebrow, title, description, children }: {
   eyebrow: string;
@@ -8,6 +9,7 @@ export function PageIntro({ eyebrow, title, description, children }: {
 }) {
   return (
     <section className="border-b border-border bg-secondary/60">
+      <SiteMotion />
       <div className="container-x py-16 md:py-24">
         <p className="eyebrow text-accent">{eyebrow}</p>
         <h1 className="mt-4 max-w-3xl text-5xl leading-[1.02] md:text-7xl">{title}</h1>

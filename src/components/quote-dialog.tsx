@@ -19,7 +19,7 @@ export function QuoteDialog({ product, className }: { product?: Product | undefi
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <Button className={className ?? "bg-accent text-accent-foreground hover:bg-accent/90"}>
+        <Button data-quote-pulse className={className ?? "bg-accent text-accent-foreground hover:bg-accent/90"}>
           Request a Quote <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
         </Button>
       </DialogTrigger>

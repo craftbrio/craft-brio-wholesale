@@ -33,7 +33,7 @@ export function SiteHeader() {
           </a>
         </div>
       </div>
-      <div className="container-x flex h-20 items-center justify-between gap-4">
+      <div className="header-main container-x flex h-20 items-center justify-between gap-4">
         <Link to="/" aria-label="Craft Brio home" onClick={() => setOpen(false)}>
           <BrandLogo />
         </Link>

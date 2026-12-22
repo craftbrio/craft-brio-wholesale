@@ -9,7 +9,7 @@ import { QuoteDialog } from "./quote-dialog";
 
 export function ProductCard({ product, priority = false }: { product: Product; priority?: boolean }) {
   return (
-    <article className="group flex h-full flex-col border border-border bg-card product-shadow transition-transform duration-300 hover:-translate-y-1">
+    <article className="group flex h-full flex-col border border-border bg-card product-shadow transition-transform duration-500 hover:-translate-y-1 motion-reduce:transform-none motion-reduce:transition-none">
       <Link to="/products/$slug" params={{ slug: product.slug }} className="block overflow-hidden border-b border-border bg-secondary">
         <div className="aspect-[4/3] overflow-hidden">
           <img

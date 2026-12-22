@@ -8,3 +8,8 @@
 - [x] Verify catalogue, forms, responsive pages, admin protection, and production build; commit the completed work.
 - [ ] Create the first admin account and assign its admin role (needs the owner's account details).
 - [ ] Replace the embedded thumbnails with full-resolution product photos when supplied.
+
+## Site motion
+- [x] Add homepage choreography, counters, marquee, and subtle scroll effects.
+- [x] Add once-only site-wide reveals, button motion, header treatment, and page fades.
+- [x] Verify normal motion, reduced motion, no-JavaScript content, and navigation.

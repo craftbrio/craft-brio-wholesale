@@ -3,6 +3,8 @@ import { ArrowRight, Globe2, MessageCircle, PackageCheck } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { ProductCard } from "@/components/product-card";
+import { MaterialMarquee } from "@/components/material-marquee";
+import { SiteMotion } from "@/components/site-motion";
 import { categories, categoryLabel, featuredProducts, getProductBySlug, products } from "@/data/products";
 import { site } from "@/lib/site";
 import { whatsappUrl } from "@/lib/whatsapp";
@@ -33,11 +35,12 @@ function HomePage() {
 
   return (
     <>
+      <SiteMotion />
       <section className="overflow-hidden">
         <div className="container-x grid gap-12 py-14 md:py-20 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:py-24">
-          <div className="craft-rise">
+          <div>
             <p className="eyebrow text-accent">Wholesale & export · Moradabad, India</p>
-            <h1 className="mt-5 max-w-2xl text-5xl leading-[0.98] sm:text-6xl md:text-7xl lg:text-[5.25rem]">
+            <h1 data-hero-heading className="mt-5 max-w-2xl text-5xl leading-[0.98] sm:text-6xl md:text-7xl lg:text-[5.25rem]">
               Brass, metal & wood décor, <em className="font-normal text-accent">crafted for the world.</em>
             </h1>
             <p className="mt-6 max-w-xl text-base leading-7 text-muted-foreground md:text-lg md:leading-8">
@@ -55,20 +58,20 @@ function HomePage() {
             </div>
           </div>
 
-          <div className="craft-rise-delay relative mx-auto w-full max-w-xl">
+          <div className="relative mx-auto w-full max-w-xl">
             <div className="absolute -right-8 -top-8 h-40 w-40 rounded-full border border-accent/25" aria-hidden="true" />
             <div className="relative grid grid-cols-2 gap-4">
-              <div className="col-span-2 overflow-hidden border-4 border-card bg-secondary soft-shadow">
+              <div data-hero-photo className="col-span-2 overflow-hidden border-4 border-card bg-secondary soft-shadow">
                 <img src={heroMain.image} alt={heroMain.alt} width="700" height="525" fetchPriority="high" className="aspect-[4/3] h-full w-full object-cover" />
               </div>
-              <div className="overflow-hidden border-4 border-card bg-secondary soft-shadow">
+              <div data-hero-small="1" className="overflow-hidden border-4 border-card bg-secondary soft-shadow">
                 <img src={heroSecond.image} alt={heroSecond.alt} width="400" height="400" className="aspect-square h-full w-full object-cover" />
               </div>
-              <div className="overflow-hidden border-4 border-card bg-secondary soft-shadow">
+              <div data-hero-small="2" className="overflow-hidden border-4 border-card bg-secondary soft-shadow">
                 <img src={heroThird.image} alt={heroThird.alt} width="400" height="400" className="aspect-square h-full w-full object-cover" />
               </div>
             </div>
-            <div className="absolute -bottom-5 left-5 bg-accent px-5 py-3 text-accent-foreground soft-shadow">
+            <div data-hero-badge className="absolute -bottom-5 left-5 bg-accent px-5 py-3 text-accent-foreground soft-shadow">
               <p className="font-serif text-2xl">52 designs</p>
               <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em]">Across 10 categories</p>
             </div>
@@ -85,7 +88,7 @@ function HomePage() {
             ["Moradabad", "Based in India"],
           ].map(([value, label]) => (
             <div key={label} className="px-3 py-7 md:py-9">
-              <p className="font-serif text-3xl md:text-4xl">{value}</p>
+              <p data-count-to={/^\d+$/.test(value ?? "") ? value : undefined} className="font-serif text-3xl md:text-4xl">{value}</p>
               <p className="mt-2 text-[0.62rem] font-bold uppercase tracking-[0.14em] text-muted-foreground">{label}</p>
             </div>
           ))}
@@ -105,10 +108,11 @@ function HomePage() {
         <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {categoryCards.map(({ category, product, count }, index) => (
             <Link
+              data-reveal
               key={category}
               to="/products"
               search={{ category }}
-              className={`group relative block overflow-hidden bg-secondary ${index === 0 ? "sm:col-span-2 lg:row-span-2" : ""}`}
+              className={`category-motion group relative block overflow-hidden bg-secondary ${index === 0 ? "sm:col-span-2 lg:row-span-2" : ""}`}
             >
               <img
                 src={product.image}
@@ -116,9 +120,9 @@ function HomePage() {
                 loading="lazy"
                 width="600"
                 height="500"
-                className={`w-full object-cover transition-transform duration-700 group-hover:scale-105 motion-reduce:transition-none ${index === 0 ? "aspect-[4/3] lg:h-full lg:aspect-auto" : "aspect-[4/3]"}`}
+                className={`w-full object-cover transition-transform duration-700 group-hover:scale-[1.06] motion-reduce:transform-none motion-reduce:transition-none ${index === 0 ? "aspect-[4/3] lg:h-full lg:aspect-auto" : "aspect-[4/3]"}`}
               />
-              <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-charcoal/90 to-transparent p-5 text-primary-foreground">
+              <div className="category-caption absolute inset-x-0 bottom-0 bg-linear-to-t from-charcoal/90 to-transparent p-5 text-primary-foreground">
                 <p className="font-serif text-2xl md:text-3xl">{categoryLabel(category)}</p>
                 <p className="mt-1 text-xs text-primary-foreground/75">{count} {count === 1 ? "design" : "designs"}</p>
               </div>
@@ -127,17 +131,19 @@ function HomePage() {
         </div>
       </section>
 
+      <MaterialMarquee />
+
       <section className="craft-surface text-primary-foreground">
         <div className="container-x grid gap-10 py-20 md:grid-cols-2 md:py-28">
-          <div>
+          <div data-about-parallax>
             <p className="eyebrow text-gold">About Craft Brio</p>
-            <h2 className="mt-4 text-4xl leading-tight md:text-6xl">A Moradabad craft brand, ready for your next collection.</h2>
+            <h2 data-word-heading className="mt-4 text-4xl leading-tight md:text-6xl">A Moradabad craft brand, ready for your next collection.</h2>
           </div>
           <div className="space-y-5 text-base leading-8 text-primary-foreground/75">
-            <p>
+            <p data-reveal className="about-copy-reveal">
               Craft Brio is the home décor and kitchenware brand of KB Handicraft. Our range brings together metal, brass, wire and wood across decorative pieces, serveware, organisers and lighting.
             </p>
-            <p>
+            <p data-reveal className="about-copy-reveal">
               We keep buying simple: browse the designs, tell us your quantities and destination, and speak directly with our team about your requirements.
             </p>
             <Button asChild variant="link" className="h-auto p-0 text-gold hover:text-primary-foreground">
@@ -167,7 +173,7 @@ function HomePage() {
               { icon: Globe2, title: "Share your requirements", text: "Tell us your required quantity, destination and any product, packaging or shipping questions." },
               { icon: MessageCircle, title: "Speak with Craft Brio", text: "Use the quote form or WhatsApp to discuss the selected products and next steps with our team." },
             ].map((step, index) => (
-              <div key={step.title} className="border border-border bg-card p-7">
+              <div data-reveal key={step.title} className="border border-border bg-card p-7">
                 <div className="flex items-center justify-between">
                   <step.icon className="h-6 w-6 text-accent" aria-hidden="true" />
                   <span className="font-serif text-3xl text-muted-foreground">0{index + 1}</span>

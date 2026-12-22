@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound, type ErrorComponentProps } from "@tans
 import { ArrowLeft, ArrowRight, Check, MessageCircle } from "lucide-react";
 
 import { ProductCard } from "@/components/product-card";
+import { SiteMotion } from "@/components/site-motion";
 import { QuoteDialog } from "@/components/quote-dialog";
 import { Button } from "@/components/ui/button";
 import { categoryLabel, getProductBySlug, products } from "@/data/products";
@@ -41,6 +42,7 @@ function ProductDetailPage() {
 
   return (
     <>
+      <SiteMotion />
       <section className="container-x py-8 md:py-12">
         <Link to="/products" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-accent">
           <ArrowLeft className="h-4 w-4" /> Back to collection

@@ -114,6 +114,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <div data-scroll-progress aria-hidden="true" className="motion-scroll-progress" />
       <SiteHeader />
       <main id="main"><Outlet /></main>
       <SiteFooter />
