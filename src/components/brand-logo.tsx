@@ -1,10 +1,8 @@
-import logo from "@/assets/craft-brio-logo.jpg.asset.json";
-
 export function BrandLogo({ inverse = false }: { inverse?: boolean }) {
   return (
     <span className="flex items-center gap-3">
       <img
-        src={logo.url}
+        src="/images/craft-brio-logo.jpg"
         alt="Craft Brio logo"
         width="70"
         height="70"

@@ -31,5 +31,5 @@ use the editor.
 
 ## Craft Brio catalogue
 
-- `src/data/products.ts` is generated from the supplied Excel catalogue and CDN asset pointers; regenerate it from the source spreadsheet rather than hand-editing individual product entries.
+- Product metadata in `src/data/products.ts` is generated from the supplied Excel catalogue; public photos live in `public/images/products/` and are referenced by `imageFilename`. Regenerate catalogue entries from the source spreadsheet rather than hand-editing product metadata.
 - Public product data stays in `src/data`; enquiries and admin roles live in Lovable Cloud so private submissions are never bundled into the site.

@@ -1,57 +1,5 @@
 import type { Product } from "./types";
 
-import product01 from "@/assets/products/craft-brio-wall-mounted-liquid-soap-dispenser-steel-bathroom.jpg.asset.json";
-import product02 from "@/assets/products/craft-brio-brass-towel-rack-bathroom-fittings-moradabad.jpg.asset.json";
-import product03 from "@/assets/products/craft-brio-traditional-brass-peacock-diya-pooja-lamp-moradabad.jpg.asset.json";
-import product04 from "@/assets/products/craft-brio-embossed-brass-serving-platter-bowl-moradabad.jpg.asset.json";
-import product05 from "@/assets/products/craft-brio-antique-finish-brass-vase-flower-urn-moradabad.jpg.asset.json";
-import product06 from "@/assets/products/craft-brio-metal-wire-holder-pen-pencil-moradabad.jpg.asset.json";
-import product07 from "@/assets/products/craft-brio-artisan-brass-home-decor-collection-moradabad.jpg.asset.json";
-import product08 from "@/assets/products/craft-brio-moradabad-handicrafts-metal-craft-centerpiece.jpg.asset.json";
-import product09 from "@/assets/products/craft-brio-handcrafted-brass-platter-tray-moradabad.jpg.asset.json";
-import product10 from "@/assets/products/craft-brio-decorative-metal-artware-moradabad-handicrafts.jpg.asset.json";
-import product11 from "@/assets/products/craft-brio-handcrafted-moradabad-brass-decorative-ware.jpg.asset.json";
-import product12 from "@/assets/products/craft-brio-moradabad-handicrafts-brass-artisan-item.jpg.asset.json";
-import product13 from "@/assets/products/craft-brio-handcrafted-brass-home-styling-decor.jpg.asset.json";
-import product14 from "@/assets/products/craft-brio-decorative-metal-craft-moradabad-handicrafts.jpg.asset.json";
-import product15 from "@/assets/products/craft-brio-handcrafted-brass-decor-piece-moradabad.jpg.asset.json";
-import product16 from "@/assets/products/craft-brio-kb-handicrafts-moradabad-artisan-craft.jpg.asset.json";
-import product17 from "@/assets/products/craft-brio-2-tier-wire-fruit-basket-wooden-lid.jpg.asset.json";
-import product18 from "@/assets/products/craft-brio-metal-kitchen-counter-storage-organizer.jpg.asset.json";
-import product19 from "@/assets/products/craft-brio-gold-hammered-brass-container-lid-spoon-moradabad.jpg.asset.json";
-import product20 from "@/assets/products/craft-brio-white-2-tier-wire-fruit-vegetable-basket.jpg.asset.json";
-import product21 from "@/assets/products/craft-brio-rose-gold-geometric-wire-napkin-holder.jpg.asset.json";
-import product22 from "@/assets/products/craft-brio-metal-hanging-pot-planter-brackets-balcony.jpg.asset.json";
-import product23 from "@/assets/products/craft-brio-decorative-gold-wire-birdcage-cloche-organizer.jpg.asset.json";
-import product24 from "@/assets/products/craft-brio-tall-metal-multi-tier-plant-stand-indoor.jpg.asset.json";
-import product25 from "@/assets/products/craft-brio-gold-arched-metal-napkin-dispenser-stand.jpg.asset.json";
-import product26 from "@/assets/products/craft-brio-scented-candle-jar-set-brass-tray-moradabad.jpg.asset.json";
-import product27 from "@/assets/products/craft-brio-handcrafted-iron-wire-fruit-basket-wooden-plate.jpg.asset.json";
-import product28 from "@/assets/products/craft-brio-wire-mesh-produce-storage-container.jpg.asset.json";
-import product29 from "@/assets/products/craft-brio-compact-metal-wire-kitchen-counter-basket.jpg.asset.json";
-import product30 from "@/assets/products/craft-brio-gold-wire-cage-candle-stand-pair-moradabad.jpg.asset.json";
-import product31 from "@/assets/products/craft-brio-antique-brass-hurricane-glass-candle-holder-moradabad.jpg.asset.json";
-import product32 from "@/assets/products/craft-brio-gold-2-tier-cake-dessert-pastry-stand.jpg.asset.json";
-import product33 from "@/assets/products/craft-brio-handcrafted-brass-pooja-diya-set-moradabad.jpg.asset.json";
-import product34 from "@/assets/products/craft-brio-decorative-gold-metal-tea-light-holder-moradabad.jpg.asset.json";
-import product35 from "@/assets/products/craft-brio-fluted-handmade-brass-decorative-bowl-moradabad.jpg.asset.json";
-import product36 from "@/assets/products/craft-brio-antique-brass-metal-wall-sconce-lantern-moradabad.jpg.asset.json";
-import product37 from "@/assets/products/craft-brio-square-metal-2-tier-pastry-dessert-stand.jpg.asset.json";
-import product38 from "@/assets/products/craft-brio-round-metal-wire-fruit-bowl-ball-feet.jpg.asset.json";
-import product39 from "@/assets/products/craft-brio-multi-arm-brass-tabletop-candelabra-moradabad.jpg.asset.json";
-import product40 from "@/assets/products/craft-brio-gold-wire-napkin-cutlery-caddy-table-organizer.jpg.asset.json";
-import product41 from "@/assets/products/craft-brio-gold-plated-basket-cutlery-utility-02.jpg.asset.json";
-import product42 from "@/assets/products/craft-brio-gold-plated-basket-cutlery-utility.jpg.asset.json";
-import product43 from "@/assets/products/craft-brio-mirror-gold-plated-tray-vanity-oval-02.jpg.asset.json";
-import product44 from "@/assets/products/craft-brio-mirror-gold-plated-tray-vanity-oval.jpg.asset.json";
-import product45 from "@/assets/products/craft-brio-mirror-tray-vanity-round-decorative-glass.jpg.asset.json";
-import product46 from "@/assets/products/craft-brio-gold-finish-pillar-candle-stand-decor-moradabad.jpg.asset.json";
-import product47 from "@/assets/products/craft-brio-wood-tray-mango-serving.jpg.asset.json";
-import product48 from "@/assets/products/craft-brio-wire-basket-copper-storage.jpg.asset.json";
-import product49 from "@/assets/products/craft-brio-metal-wire-basket-wooden-black-base-moradabad.jpg.asset.json";
-import product50 from "@/assets/products/craft-brio-tiered-tier-fruit-vegetable-basket-02.jpg.asset.json";
-import product51 from "@/assets/products/craft-brio-tiered-tier-fruit-vegetable-basket.jpg.asset.json";
-import product52 from "@/assets/products/craft-brio-tiered-tier-metal-wire-basket-kitchen-moradabad.jpg.asset.json";
 
 export const products: Product[] = [
   {
@@ -60,7 +8,7 @@ export const products: Product[] = [
     category: "Bathroom Hardware",
     imageFilename: "craft-brio-wall-mounted-liquid-soap-dispenser-steel-bathroom.jpg",
     alt: "Wall Mounted Liquid Soap Dispenser by Craft Brio Moradabad",
-    image: product01.url,
+    image: "/images/products/craft-brio-wall-mounted-liquid-soap-dispenser-steel-bathroom.jpg",
   },
   {
     slug: "brass-towel-rack-bathroom-fittings-moradabad",
@@ -68,7 +16,7 @@ export const products: Product[] = [
     category: "Bathroom Hardware",
     imageFilename: "craft-brio-brass-towel-rack-bathroom-fittings-moradabad.jpg",
     alt: "Brass Towel Rack & Fittings by Craft Brio Moradabad",
-    image: product02.url,
+    image: "/images/products/craft-brio-brass-towel-rack-bathroom-fittings-moradabad.jpg",
   },
   {
     slug: "traditional-brass-peacock-diya-pooja-lamp-moradabad",
@@ -76,7 +24,7 @@ export const products: Product[] = [
     category: "Brass Decor And Urlis",
     imageFilename: "craft-brio-traditional-brass-peacock-diya-pooja-lamp-moradabad.jpg",
     alt: "Traditional Brass Peacock Diya by Craft Brio Moradabad",
-    image: product03.url,
+    image: "/images/products/craft-brio-traditional-brass-peacock-diya-pooja-lamp-moradabad.jpg",
   },
   {
     slug: "embossed-brass-serving-platter-bowl-moradabad",
@@ -84,7 +32,7 @@ export const products: Product[] = [
     category: "Brass Decor And Urlis",
     imageFilename: "craft-brio-embossed-brass-serving-platter-bowl-moradabad.jpg",
     alt: "Embossed Brass Serving Platter by Craft Brio Moradabad",
-    image: product04.url,
+    image: "/images/products/craft-brio-embossed-brass-serving-platter-bowl-moradabad.jpg",
   },
   {
     slug: "antique-finish-brass-vase-flower-urn-moradabad",
@@ -92,7 +40,7 @@ export const products: Product[] = [
     category: "Brass Decor And Urlis",
     imageFilename: "craft-brio-antique-finish-brass-vase-flower-urn-moradabad.jpg",
     alt: "Antique Finish Brass Vase & Urn by Craft Brio Moradabad",
-    image: product05.url,
+    image: "/images/products/craft-brio-antique-finish-brass-vase-flower-urn-moradabad.jpg",
   },
   {
     slug: "metal-wire-holder-pen-pencil-moradabad",
@@ -100,7 +48,7 @@ export const products: Product[] = [
     category: "Desk Organizers",
     imageFilename: "craft-brio-metal-wire-holder-pen-pencil-moradabad.jpg",
     alt: "Metal Wire Pen Pencil Holder by Craft Brio Moradabad",
-    image: product06.url,
+    image: "/images/products/craft-brio-metal-wire-holder-pen-pencil-moradabad.jpg",
   },
   {
     slug: "artisan-brass-home-decor-collection-moradabad",
@@ -108,7 +56,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-artisan-brass-home-decor-collection-moradabad.jpg",
     alt: "Artisan Brass Home Decor by Craft Brio Moradabad",
-    image: product07.url,
+    image: "/images/products/craft-brio-artisan-brass-home-decor-collection-moradabad.jpg",
   },
   {
     slug: "moradabad-handicrafts-metal-craft-centerpiece",
@@ -116,7 +64,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-moradabad-handicrafts-metal-craft-centerpiece.jpg",
     alt: "Moradabad Metal Craft Centerpiece by Craft Brio Moradabad",
-    image: product08.url,
+    image: "/images/products/craft-brio-moradabad-handicrafts-metal-craft-centerpiece.jpg",
   },
   {
     slug: "handcrafted-brass-platter-tray-moradabad",
@@ -124,7 +72,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-handcrafted-brass-platter-tray-moradabad.jpg",
     alt: "Handcrafted Brass Platter Tray by Craft Brio Moradabad",
-    image: product09.url,
+    image: "/images/products/craft-brio-handcrafted-brass-platter-tray-moradabad.jpg",
   },
   {
     slug: "decorative-metal-artware-moradabad-handicrafts",
@@ -132,7 +80,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-decorative-metal-artware-moradabad-handicrafts.jpg",
     alt: "Decorative Metal Artware by Craft Brio Moradabad",
-    image: product10.url,
+    image: "/images/products/craft-brio-decorative-metal-artware-moradabad-handicrafts.jpg",
   },
   {
     slug: "handcrafted-moradabad-brass-decorative-ware",
@@ -140,7 +88,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-handcrafted-moradabad-brass-decorative-ware.jpg",
     alt: "Handcrafted Brass Decorative Ware by Craft Brio Moradabad",
-    image: product11.url,
+    image: "/images/products/craft-brio-handcrafted-moradabad-brass-decorative-ware.jpg",
   },
   {
     slug: "moradabad-handicrafts-brass-artisan-item",
@@ -148,7 +96,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-moradabad-handicrafts-brass-artisan-item.jpg",
     alt: "Moradabad Handicrafts Brass Item by Craft Brio Moradabad",
-    image: product12.url,
+    image: "/images/products/craft-brio-moradabad-handicrafts-brass-artisan-item.jpg",
   },
   {
     slug: "handcrafted-brass-home-styling-decor",
@@ -156,7 +104,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-handcrafted-brass-home-styling-decor.jpg",
     alt: "Handcrafted Brass Home Styling Decor by Craft Brio Moradabad",
-    image: product13.url,
+    image: "/images/products/craft-brio-handcrafted-brass-home-styling-decor.jpg",
   },
   {
     slug: "decorative-metal-craft-moradabad-handicrafts",
@@ -164,7 +112,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-decorative-metal-craft-moradabad-handicrafts.jpg",
     alt: "Decorative Metal Craft by Craft Brio Moradabad",
-    image: product14.url,
+    image: "/images/products/craft-brio-decorative-metal-craft-moradabad-handicrafts.jpg",
   },
   {
     slug: "handcrafted-brass-decor-piece-moradabad",
@@ -172,7 +120,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-handcrafted-brass-decor-piece-moradabad.jpg",
     alt: "Handcrafted Brass Decor Piece by Craft Brio Moradabad",
-    image: product15.url,
+    image: "/images/products/craft-brio-handcrafted-brass-decor-piece-moradabad.jpg",
   },
   {
     slug: "kb-handicrafts-moradabad-artisan-craft",
@@ -180,7 +128,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-kb-handicrafts-moradabad-artisan-craft.jpg",
     alt: "KB Handicrafts Artisan Craft by Craft Brio Moradabad",
-    image: product16.url,
+    image: "/images/products/craft-brio-kb-handicrafts-moradabad-artisan-craft.jpg",
   },
   {
     slug: "2-tier-wire-fruit-basket-wooden-lid",
@@ -188,7 +136,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-2-tier-wire-fruit-basket-wooden-lid.jpg",
     alt: "2-Tier Wire Fruit Basket with Wooden Lid by Craft Brio Moradabad",
-    image: product17.url,
+    image: "/images/products/craft-brio-2-tier-wire-fruit-basket-wooden-lid.jpg",
   },
   {
     slug: "metal-kitchen-counter-storage-organizer",
@@ -196,7 +144,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-metal-kitchen-counter-storage-organizer.jpg",
     alt: "Kitchen Counter Storage Organizer by Craft Brio Moradabad",
-    image: product18.url,
+    image: "/images/products/craft-brio-metal-kitchen-counter-storage-organizer.jpg",
   },
   {
     slug: "gold-hammered-brass-container-lid-spoon-moradabad",
@@ -204,7 +152,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-gold-hammered-brass-container-lid-spoon-moradabad.jpg",
     alt: "Gold Hammered Brass Container with Lid by Craft Brio Moradabad",
-    image: product19.url,
+    image: "/images/products/craft-brio-gold-hammered-brass-container-lid-spoon-moradabad.jpg",
   },
   {
     slug: "white-2-tier-wire-fruit-vegetable-basket",
@@ -212,7 +160,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-white-2-tier-wire-fruit-vegetable-basket.jpg",
     alt: "White 2-Tier Wire Fruit Basket by Craft Brio Moradabad",
-    image: product20.url,
+    image: "/images/products/craft-brio-white-2-tier-wire-fruit-vegetable-basket.jpg",
   },
   {
     slug: "rose-gold-geometric-wire-napkin-holder",
@@ -220,7 +168,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-rose-gold-geometric-wire-napkin-holder.jpg",
     alt: "Rose Gold Geometric Wire Napkin Holder by Craft Brio Moradabad",
-    image: product21.url,
+    image: "/images/products/craft-brio-rose-gold-geometric-wire-napkin-holder.jpg",
   },
   {
     slug: "metal-hanging-pot-planter-brackets-balcony",
@@ -228,7 +176,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-metal-hanging-pot-planter-brackets-balcony.jpg",
     alt: "Metal Hanging Pot Planter Brackets by Craft Brio Moradabad",
-    image: product22.url,
+    image: "/images/products/craft-brio-metal-hanging-pot-planter-brackets-balcony.jpg",
   },
   {
     slug: "decorative-gold-wire-birdcage-cloche-organizer",
@@ -236,7 +184,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-decorative-gold-wire-birdcage-cloche-organizer.jpg",
     alt: "Decorative Gold Birdcage Organizer by Craft Brio Moradabad",
-    image: product23.url,
+    image: "/images/products/craft-brio-decorative-gold-wire-birdcage-cloche-organizer.jpg",
   },
   {
     slug: "tall-metal-multi-tier-plant-stand-indoor",
@@ -244,7 +192,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-tall-metal-multi-tier-plant-stand-indoor.jpg",
     alt: "Tall Metal Multi-Tier Plant Stand by Craft Brio Moradabad",
-    image: product24.url,
+    image: "/images/products/craft-brio-tall-metal-multi-tier-plant-stand-indoor.jpg",
   },
   {
     slug: "gold-arched-metal-napkin-dispenser-stand",
@@ -252,7 +200,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-gold-arched-metal-napkin-dispenser-stand.jpg",
     alt: "Gold Arched Metal Napkin Dispenser by Craft Brio Moradabad",
-    image: product25.url,
+    image: "/images/products/craft-brio-gold-arched-metal-napkin-dispenser-stand.jpg",
   },
   {
     slug: "scented-candle-jar-set-brass-tray-moradabad",
@@ -260,7 +208,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-scented-candle-jar-set-brass-tray-moradabad.jpg",
     alt: "Scented Candle Jar Set with Brass Tray by Craft Brio Moradabad",
-    image: product26.url,
+    image: "/images/products/craft-brio-scented-candle-jar-set-brass-tray-moradabad.jpg",
   },
   {
     slug: "handcrafted-iron-wire-fruit-basket-wooden-plate",
@@ -268,7 +216,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-handcrafted-iron-wire-fruit-basket-wooden-plate.jpg",
     alt: "Iron Wire Fruit Basket with Wooden Plate by Craft Brio Moradabad",
-    image: product27.url,
+    image: "/images/products/craft-brio-handcrafted-iron-wire-fruit-basket-wooden-plate.jpg",
   },
   {
     slug: "wire-mesh-produce-storage-container",
@@ -276,7 +224,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-wire-mesh-produce-storage-container.jpg",
     alt: "Wire Mesh Produce Storage Container by Craft Brio Moradabad",
-    image: product28.url,
+    image: "/images/products/craft-brio-wire-mesh-produce-storage-container.jpg",
   },
   {
     slug: "compact-metal-wire-kitchen-counter-basket",
@@ -284,7 +232,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-compact-metal-wire-kitchen-counter-basket.jpg",
     alt: "Compact Metal Wire Kitchen Basket by Craft Brio Moradabad",
-    image: product29.url,
+    image: "/images/products/craft-brio-compact-metal-wire-kitchen-counter-basket.jpg",
   },
   {
     slug: "gold-wire-cage-candle-stand-pair-moradabad",
@@ -292,7 +240,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-gold-wire-cage-candle-stand-pair-moradabad.jpg",
     alt: "Gold Wire Cage Candle Stand Pair by Craft Brio Moradabad",
-    image: product30.url,
+    image: "/images/products/craft-brio-gold-wire-cage-candle-stand-pair-moradabad.jpg",
   },
   {
     slug: "antique-brass-hurricane-glass-candle-holder-moradabad",
@@ -300,7 +248,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-antique-brass-hurricane-glass-candle-holder-moradabad.jpg",
     alt: "Antique Brass Hurricane Candle Holder by Craft Brio Moradabad",
-    image: product31.url,
+    image: "/images/products/craft-brio-antique-brass-hurricane-glass-candle-holder-moradabad.jpg",
   },
   {
     slug: "gold-2-tier-cake-dessert-pastry-stand",
@@ -308,7 +256,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-gold-2-tier-cake-dessert-pastry-stand.jpg",
     alt: "Gold 2-Tier Cake & Dessert Stand by Craft Brio Moradabad",
-    image: product32.url,
+    image: "/images/products/craft-brio-gold-2-tier-cake-dessert-pastry-stand.jpg",
   },
   {
     slug: "handcrafted-brass-pooja-diya-set-moradabad",
@@ -316,7 +264,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-handcrafted-brass-pooja-diya-set-moradabad.jpg",
     alt: "Handcrafted Brass Pooja Diya Set by Craft Brio Moradabad",
-    image: product33.url,
+    image: "/images/products/craft-brio-handcrafted-brass-pooja-diya-set-moradabad.jpg",
   },
   {
     slug: "decorative-gold-metal-tea-light-holder-moradabad",
@@ -324,7 +272,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-decorative-gold-metal-tea-light-holder-moradabad.jpg",
     alt: "Decorative Gold Metal Tea Light Holder by Craft Brio Moradabad",
-    image: product34.url,
+    image: "/images/products/craft-brio-decorative-gold-metal-tea-light-holder-moradabad.jpg",
   },
   {
     slug: "fluted-handmade-brass-decorative-bowl-moradabad",
@@ -332,7 +280,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-fluted-handmade-brass-decorative-bowl-moradabad.jpg",
     alt: "Fluted Handmade Brass Decorative Bowl by Craft Brio Moradabad",
-    image: product35.url,
+    image: "/images/products/craft-brio-fluted-handmade-brass-decorative-bowl-moradabad.jpg",
   },
   {
     slug: "antique-brass-metal-wall-sconce-lantern-moradabad",
@@ -340,7 +288,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-antique-brass-metal-wall-sconce-lantern-moradabad.jpg",
     alt: "Antique Brass Metal Wall Sconce Lantern by Craft Brio Moradabad",
-    image: product36.url,
+    image: "/images/products/craft-brio-antique-brass-metal-wall-sconce-lantern-moradabad.jpg",
   },
   {
     slug: "square-metal-2-tier-pastry-dessert-stand",
@@ -348,7 +296,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-square-metal-2-tier-pastry-dessert-stand.jpg",
     alt: "Square Metal 2-Tier Pastry Stand by Craft Brio Moradabad",
-    image: product37.url,
+    image: "/images/products/craft-brio-square-metal-2-tier-pastry-dessert-stand.jpg",
   },
   {
     slug: "round-metal-wire-fruit-bowl-ball-feet",
@@ -356,7 +304,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-round-metal-wire-fruit-bowl-ball-feet.jpg",
     alt: "Round Metal Wire Fruit Bowl with Feet by Craft Brio Moradabad",
-    image: product38.url,
+    image: "/images/products/craft-brio-round-metal-wire-fruit-bowl-ball-feet.jpg",
   },
   {
     slug: "multi-arm-brass-tabletop-candelabra-moradabad",
@@ -364,7 +312,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-multi-arm-brass-tabletop-candelabra-moradabad.jpg",
     alt: "Multi-Arm Brass Tabletop Candelabra by Craft Brio Moradabad",
-    image: product39.url,
+    image: "/images/products/craft-brio-multi-arm-brass-tabletop-candelabra-moradabad.jpg",
   },
   {
     slug: "gold-wire-napkin-cutlery-caddy-table-organizer",
@@ -372,7 +320,7 @@ export const products: Product[] = [
     category: "Handicrafts And Decor",
     imageFilename: "craft-brio-gold-wire-napkin-cutlery-caddy-table-organizer.jpg",
     alt: "Gold Wire Napkin & Cutlery Caddy by Craft Brio Moradabad",
-    image: product40.url,
+    image: "/images/products/craft-brio-gold-wire-napkin-cutlery-caddy-table-organizer.jpg",
   },
   {
     slug: "gold-plated-basket-cutlery-utility-02",
@@ -380,7 +328,7 @@ export const products: Product[] = [
     category: "Kitchen Organizers",
     imageFilename: "craft-brio-gold-plated-basket-cutlery-utility-02.jpg",
     alt: "Gold Plated Cutlery Utility Basket by Craft Brio Moradabad",
-    image: product41.url,
+    image: "/images/products/craft-brio-gold-plated-basket-cutlery-utility-02.jpg",
   },
   {
     slug: "gold-plated-basket-cutlery-utility",
@@ -388,7 +336,7 @@ export const products: Product[] = [
     category: "Kitchen Organizers",
     imageFilename: "craft-brio-gold-plated-basket-cutlery-utility.jpg",
     alt: "Gold Plated Cutlery Utility Basket by Craft Brio Moradabad",
-    image: product42.url,
+    image: "/images/products/craft-brio-gold-plated-basket-cutlery-utility.jpg",
   },
   {
     slug: "mirror-gold-plated-tray-vanity-oval-02",
@@ -396,7 +344,7 @@ export const products: Product[] = [
     category: "Mirror Trays",
     imageFilename: "craft-brio-mirror-gold-plated-tray-vanity-oval-02.jpg",
     alt: "Craft Brio Oval Glass Mirror Gold Plated Decorative Tray by Craft Brio Moradabad",
-    image: product43.url,
+    image: "/images/products/craft-brio-mirror-gold-plated-tray-vanity-oval-02.jpg",
   },
   {
     slug: "mirror-gold-plated-tray-vanity-oval",
@@ -404,7 +352,7 @@ export const products: Product[] = [
     category: "Mirror Trays",
     imageFilename: "craft-brio-mirror-gold-plated-tray-vanity-oval.jpg",
     alt: "Craft Brio Oval Glass Mirror Gold Plated Decorative Tray by Craft Brio Moradabad",
-    image: product44.url,
+    image: "/images/products/craft-brio-mirror-gold-plated-tray-vanity-oval.jpg",
   },
   {
     slug: "mirror-tray-vanity-round-decorative-glass",
@@ -412,7 +360,7 @@ export const products: Product[] = [
     category: "Mirror Trays",
     imageFilename: "craft-brio-mirror-tray-vanity-round-decorative-glass.jpg",
     alt: "Craft Brio Round Decorative Glass Mirror Tray by Craft Brio Moradabad",
-    image: product45.url,
+    image: "/images/products/craft-brio-mirror-tray-vanity-round-decorative-glass.jpg",
   },
   {
     slug: "gold-finish-pillar-candle-stand-decor-moradabad",
@@ -420,7 +368,7 @@ export const products: Product[] = [
     category: "Pooja And Lighting",
     imageFilename: "craft-brio-gold-finish-pillar-candle-stand-decor-moradabad.jpg",
     alt: "Gold Finish Pillar Candle Stand by Craft Brio Moradabad",
-    image: product46.url,
+    image: "/images/products/craft-brio-gold-finish-pillar-candle-stand-decor-moradabad.jpg",
   },
   {
     slug: "wood-tray-mango-serving",
@@ -428,7 +376,7 @@ export const products: Product[] = [
     category: "Serving Trays",
     imageFilename: "craft-brio-wood-tray-mango-serving.jpg",
     alt: "Mango Wood Serving Tray by Craft Brio Moradabad",
-    image: product47.url,
+    image: "/images/products/craft-brio-wood-tray-mango-serving.jpg",
   },
   {
     slug: "wire-basket-copper-storage",
@@ -436,7 +384,7 @@ export const products: Product[] = [
     category: "Storage Baskets",
     imageFilename: "craft-brio-wire-basket-copper-storage.jpg",
     alt: "Craft Brio Copper Wire Storage Basket by Craft Brio Moradabad",
-    image: product48.url,
+    image: "/images/products/craft-brio-wire-basket-copper-storage.jpg",
   },
   {
     slug: "metal-wire-basket-wooden-black-base-moradabad",
@@ -444,7 +392,7 @@ export const products: Product[] = [
     category: "Storage Baskets",
     imageFilename: "craft-brio-metal-wire-basket-wooden-black-base-moradabad.jpg",
     alt: "Craft Brio Metal Wire Black Basket with Wooden Base by Craft Brio Moradabad",
-    image: product49.url,
+    image: "/images/products/craft-brio-metal-wire-basket-wooden-black-base-moradabad.jpg",
   },
   {
     slug: "tiered-tier-fruit-vegetable-basket-02",
@@ -452,7 +400,7 @@ export const products: Product[] = [
     category: "Tiered Baskets",
     imageFilename: "craft-brio-tiered-tier-fruit-vegetable-basket-02.jpg",
     alt: "Craft Brio 2-Tier Fruit and Vegetable Basket by Craft Brio Moradabad",
-    image: product50.url,
+    image: "/images/products/craft-brio-tiered-tier-fruit-vegetable-basket-02.jpg",
   },
   {
     slug: "tiered-tier-fruit-vegetable-basket",
@@ -460,7 +408,7 @@ export const products: Product[] = [
     category: "Tiered Baskets",
     imageFilename: "craft-brio-tiered-tier-fruit-vegetable-basket.jpg",
     alt: "Craft Brio 2-Tier Fruit and Vegetable Basket by Craft Brio Moradabad",
-    image: product51.url,
+    image: "/images/products/craft-brio-tiered-tier-fruit-vegetable-basket.jpg",
   },
   {
     slug: "tiered-tier-metal-wire-basket-kitchen-moradabad",
@@ -468,7 +416,7 @@ export const products: Product[] = [
     category: "Tiered Baskets",
     imageFilename: "craft-brio-tiered-tier-metal-wire-basket-kitchen-moradabad.jpg",
     alt: "Craft Brio 3-Tier Metal Wire Kitchen Storage Basket by Craft Brio Moradabad",
-    image: product52.url,
+    image: "/images/products/craft-brio-tiered-tier-metal-wire-basket-kitchen-moradabad.jpg",
   },
 ];
 

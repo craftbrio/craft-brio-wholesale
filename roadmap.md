@@ -7,7 +7,7 @@
 - [x] Keep the public lead flow WhatsApp-first and uncomplicated.
 - [x] Verify catalogue, forms, responsive pages, admin protection, and production build; commit the completed work.
 - [ ] Create the first admin account and assign its admin role (needs the owner's account details).
-- [ ] Replace the embedded thumbnails with full-resolution product photos when supplied.
+- [x] Replace matching thumbnails with supplied full-resolution local photos; keep the existing images for unmatched products.
 
 ## Site motion
 - [x] Add homepage choreography, counters, marquee, and subtle scroll effects.

@@ -1,3 +1,5 @@
+import { existsSync } from "node:fs";
+import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { products } from "@/data/products";
@@ -10,6 +12,13 @@ describe("Craft Brio catalogue", () => {
     expect(new Set(products.map((product) => product.imageFilename)).size).toBe(52);
     expect(products.every((product) => product.name && product.image && product.category)).toBe(true);
     expect(products.some((product) => product.name === "Brand")).toBe(false);
+  });
+
+  it("uses repository-hosted image files for every product", () => {
+    for (const product of products) {
+      expect(product.image).toBe(`/images/products/${product.imageFilename}`);
+      expect(existsSync(resolve(process.cwd(), "public", product.image.slice(1)))).toBe(true);
+    }
   });
 
   it("fills the WhatsApp message with the selected product", () => {
