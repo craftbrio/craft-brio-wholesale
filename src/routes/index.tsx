@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { ProductCard } from "@/components/product-card";
 import { MaterialMarquee } from "@/components/material-marquee";
 import { SiteMotion } from "@/components/site-motion";
-import { categories, categoryLabel, featuredProducts, getProductBySlug, products } from "@/data/products";
+import { categories, categoryLabel, featuredProducts, products } from "@/data/products";
 import { site } from "@/lib/site";
 import { whatsappUrl } from "@/lib/whatsapp";
 
@@ -24,9 +24,6 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
-  const heroMain = getProductBySlug("mirror-gold-plated-tray-vanity-oval") ?? products[0]!;
-  const heroSecond = getProductBySlug("traditional-brass-peacock-diya-pooja-lamp-moradabad") ?? products[1]!;
-  const heroThird = getProductBySlug("wood-tray-mango-serving") ?? products[2]!;
   const categoryCards = categories.slice(0, 5).map((category) => ({
     category,
     product: products.find((item) => item.category === category)!,
@@ -36,44 +33,68 @@ function HomePage() {
   return (
     <>
       <SiteMotion />
-      <section className="overflow-hidden">
-        <div className="container-x grid gap-12 py-14 md:py-20 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:py-24">
-          <div>
-            <p className="eyebrow text-accent">Wholesale & export · Moradabad, India</p>
-            <h1 data-hero-heading className="mt-5 max-w-2xl text-5xl leading-[0.98] sm:text-6xl md:text-7xl lg:text-[5.25rem]">
-              Brass, metal & wood décor, <em className="font-normal text-accent">crafted for the world.</em>
+      <section className="relative overflow-hidden bg-[#22110b] text-[#f7f1e8]">
+        <div
+          data-hero-photo
+          className="relative h-[22rem] w-full overflow-hidden sm:h-[28rem] lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[58%]"
+        >
+          <img
+            src="/images/craft-brio-home-hero.jpg"
+            alt="Handcrafted brass, metal and wooden home décor and tableware by Craft Brio, Moradabad"
+            width="1400"
+            height="1000"
+            fetchPriority="high"
+            className="h-full w-full object-cover object-center"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#22110b] via-[#22110b]/45 to-transparent lg:bg-gradient-to-r lg:from-[#22110b] lg:via-[#22110b]/60 lg:to-transparent"
+          />
+        </div>
+
+        <div className="container-x relative z-10 py-12 sm:py-16 lg:py-24 xl:py-28">
+          <div className="max-w-2xl lg:max-w-[60%]">
+            <p className="eyebrow text-[#c9a96e]">Wholesale & export · Moradabad, India</p>
+            <h1
+              data-hero-heading
+              className="mt-5 font-serif text-4xl uppercase leading-[0.98] tracking-[0.02em] text-[#f7f1e8] sm:text-5xl md:text-6xl lg:text-[4.5rem]"
+            >
+              Brass, metal &amp; wood décor,{" "}
+              <em className="font-normal text-[#d4af37]">crafted for the world.</em>
             </h1>
-            <p className="mt-6 max-w-xl text-base leading-7 text-muted-foreground md:text-lg md:leading-8">
+            <p className="mt-6 max-w-xl text-base leading-7 text-[#f7f1e8]/80 md:text-lg md:leading-8">
               Home décor and kitchen pieces by KB Handicraft, made for bulk and export buyers. Browse the collection and start a direct conversation with our team.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
-                <Link to="/products">Explore the collection <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <Button
+                asChild
+                size="lg"
+                className="bg-[#e27d33] text-white hover:bg-[#e27d33]/90"
+              >
+                <Link to="/products">
+                  Explore the collection <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="border-primary/30 text-primary hover:bg-primary/5">
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="border-[#c9a96e]/50 bg-[#22110b]/60 text-[#f7f1e8] hover:border-[#d4af37] hover:bg-[#c9a96e]/15 hover:text-[#f7f1e8]"
+              >
                 <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp us
                 </a>
               </Button>
             </div>
-          </div>
-
-          <div className="relative mx-auto w-full max-w-xl">
-            <div className="absolute -right-8 -top-8 h-40 w-40 rounded-full border border-accent/25" aria-hidden="true" />
-            <div className="relative grid grid-cols-2 gap-4">
-              <div data-hero-photo className="col-span-2 overflow-hidden border-4 border-card bg-secondary soft-shadow">
-                <img src={heroMain.image} alt={heroMain.alt} width="700" height="525" fetchPriority="high" className="aspect-[4/3] h-full w-full object-cover" />
-              </div>
-              <div data-hero-small="1" className="overflow-hidden border-4 border-card bg-secondary soft-shadow">
-                <img src={heroSecond.image} alt={heroSecond.alt} width="400" height="400" className="aspect-square h-full w-full object-cover" />
-              </div>
-              <div data-hero-small="2" className="overflow-hidden border-4 border-card bg-secondary soft-shadow">
-                <img src={heroThird.image} alt={heroThird.alt} width="400" height="400" className="aspect-square h-full w-full object-cover" />
-              </div>
-            </div>
-            <div data-hero-badge className="absolute -bottom-5 left-5 bg-accent px-5 py-3 text-accent-foreground soft-shadow">
-              <p className="font-serif text-2xl">52 designs</p>
-              <p className="text-[0.6rem] font-bold uppercase tracking-[0.16em]">Across 10 categories</p>
+            <div
+              data-hero-badge
+              className="mt-10 inline-flex items-center gap-4 border border-[#c9a96e]/35 bg-[#22110b]/85 px-5 py-3 backdrop-blur-sm"
+            >
+              <p className="font-serif text-2xl text-[#d4af37]">52 designs</p>
+              <span className="h-5 w-px bg-[#c9a96e]/30" aria-hidden="true" />
+              <p className="text-[0.65rem] font-bold uppercase tracking-[0.16em] text-[#f7f1e8]/85">
+                Across 10 categories
+              </p>
             </div>
           </div>
         </div>
